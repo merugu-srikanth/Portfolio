@@ -2,6 +2,8 @@ import Section from "../components/Section";
 import { site } from "../data/siteData";
 import { motion } from "framer-motion";
 import { fadeUp, stagger } from "../lib/motion";
+import { FiCheck } from "react-icons/fi";
+
 
 export default function About() {
   return (
@@ -17,11 +19,23 @@ export default function About() {
           </motion.p>
 
           <motion.div variants={fadeUp} className="mt-6 grid gap-3">
-            {site.about.bullets.map((b) => (
-              <div key={b} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white/80">
-                {b}
-              </div>
-            ))}
+            <motion.div
+  variants={fadeUp}
+  className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-3"
+>
+  {site.about.bullets.map((b) => (
+    <div
+      key={b}
+      className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white/80"
+    >
+      <div className="flex items-center gap-2">
+        <FiCheck className="text-emerald-400 shrink-0" />
+        {b}
+      </div>
+    </div>
+  ))}
+</motion.div>
+
           </motion.div>
         </motion.div>
 

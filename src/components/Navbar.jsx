@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import Magnetic from "./Magnetic";
+// import logo from "../Assets/SreeLogo.png"
+// import logo2 from "../Assets/LogoSree.png"
+import logo3 from "../Assets/LogoFAv.png"
 
 const cx = (...c) => c.filter(Boolean).join(" ");
 
@@ -63,8 +66,13 @@ export default function Navbar() {
         )}
       >
         <button onClick={() => jump("home")} className="group flex items-center gap-2 rounded-xl px-2 py-1" data-cursor="hover">
-          <span className="text-sm font-semibold tracking-tight">Srikanth</span>
-          <span className="text-xs text-white/50 group-hover:text-white/70 transition">UI Engineer</span>
+                     <img src={logo3}  className="md:h-12 h-9 "/>
+          <div className="flex flex-col"> 
+          <span className="text-xl md:text-2xl font-serif font-semibold tracking-tight">SRIKANTH</span>
+       
+          <span className="text-xs text-white/50 group-hover:text-white/70 transition font-serif font-semibold tracking-tight">WEB DEVELOPER</span>
+         </div>
+         
         </button>
 
         <div className="hidden md:flex items-center gap-1">

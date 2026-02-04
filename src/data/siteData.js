@@ -7,7 +7,7 @@ export const site = {
   email: "yourmail@gmail.com",
   whatsapp: "+91XXXXXXXXXX",
   hero: {
-    headline1: "I build fast, premium web experiences.",
+    headline1: "I Build Fast, Premium Web Experiences.",
     headline2: "React / Next.js / UI Engineering.",
     subline:
       "I design and build responsive, high-converting websites & dashboards with clean UI, smooth motion, and scalable code.",
@@ -27,12 +27,22 @@ export const site = {
     title: "About",
     story:
       "I’m a frontend developer focused on clean UI engineering. I love building dashboards, landing pages, and admin panels that feel premium and perform fast.",
-    bullets: [
-      "UI Engineering (React, Tailwind)",
-      "API integration & dashboards",
-      "Performance + responsive mastery",
-      "Clean code & on-time delivery",
-    ],
+   bullets: [
+  "UI Engineering (React, Tailwind)",
+  "Component-driven architecture",
+  "API integration & dashboards",
+  "State & data flow management",
+  "Performance + responsive ",
+
+  "RESTful API consumption",
+  "Auth & role-based access flows",
+  "Node.js & Express services",
+  // "SQL database fundamentals",
+  "Error handling & validations",
+
+  "Clean code & on-time delivery",
+],
+
     nowNextAlways: [
       { k: "Now", v: "Building modern React apps with motion and clean UX." },
       { k: "Next", v: "More case-study driven work + better design systems." },

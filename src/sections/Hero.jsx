@@ -33,7 +33,7 @@ export default function Hero() {
               className="mt-5 text-4xl md:text-6xl font-semibold tracking-tight leading-[1.02]"
             >
               <span className="block">{site.hero.headline1}</span>
-              <span className="block text-white/70">{site.hero.headline2}</span>
+              <span className="block text-white/70 text-2xl md:text-4xl mt-3">{site.hero.headline2}</span>
             </motion.h1>
 
             <motion.p variants={fadeUp} className="mt-4 max-w-xl text-base md:text-lg text-white/70">

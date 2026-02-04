@@ -19,6 +19,11 @@ export default function App() {
     <div className="relative min-h-screen"
     // style={{ backgroundImage: `url(${bgimage})`, backgroundSize: '100% 100%', backgroundPosition: 'center' }}>
     >
+      <div class="fixed inset-0 z-0 overflow-hidden">
+  <div class="absolute top-1/4 left-1/4 w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] lg:w-[600px] lg:h-[600px] rounded-full bg-gradient-to-r from-accent/10 to-accent2/10 blur-3xl animate-pulse"></div>
+  <div class="absolute bottom-1/4 right-1/4 w-[250px] h-[250px] sm:w-[350px] sm:h-[350px] lg:w-[500px] lg:h-[500px] rounded-full bg-gradient-to-r from-accent3/5 to-transparent blur-3xl"></div>
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] sm:w-[600px] sm:h-[600px] lg:w-[800px] lg:h-[800px] rounded-full bg-gradient-to-r from-transparent via-accent/5 to-transparent blur-3xl"></div>
+</div>
       <SmoothScroll />
       {/* <Cursor /> */}
       <SplashCursor />
